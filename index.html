@@ -134,7 +134,8 @@ function generate() {
     clearInterval(loadInterval);
     document.getElementById("loadingSection").style.display = "none";
     document.getElementById("inputSection").style.display   = "block";
-    document.getElementById("errorMsg").textContent = e.message || "Fehler beim Generieren.";
+    document.getElementById("errorMsg").textContent = "Das hat gerade nicht geklappt. Bitte versuch es in ein paar Minuten nochmal. Kommt der Fehler wieder, melde dich bitte beim Team.";
+    console.error(e);
   });
 }
 
